@@ -20,5 +20,5 @@ jobs:
           node-version: '22'
       - name: Run public runtime, MCP, browser, & PDF smoke tests
         run: npm test
-      - name: Verify 3-volume monograph & literate .en blocks
+      - name: Verify 4-volume monograph & literate .en blocks
         run: npm run book:check
