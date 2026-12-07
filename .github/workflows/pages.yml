@@ -24,11 +24,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Assemble unified Pages site
         run: |
-          mkdir -p _site/playground _site/prebuilt _site/pdf
+          mkdir -p _site/playground _site/prebuilt _site/pdf _site/poster
           cp -R prebuilt/books/. _site/
           cp -R playground/. _site/playground/
           cp prebuilt/endash-browser.js prebuilt/endash-stdlib-pack.js prebuilt/endash-graph-data.js _site/prebuilt/
           cp books/pdf/*.pdf _site/pdf/
+          cp books/poster/endash-formal-type-theory-poster-a0.pdf books/poster/poster-functorial-type-theory.png books/poster/poster-manifest.json _site/poster/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
